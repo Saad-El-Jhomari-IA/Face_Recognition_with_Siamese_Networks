@@ -37,7 +37,9 @@ Standard Convolutional Neural Networks (CNNs) trained for multi-class classifica
 ## 🔬 How Siamese Networks & Triplet Loss Work
 
 A **Siamese Network** consists of multiple identical sub-networks that share the exact same architecture and **tied weights**. Each input image is mapped by this shared encoder $f(\cdot)$ into a dense latent vector representation (*embedding* of dimension 4,096).
-
+<p align="center">
+  <img src="assets/siamese_architecture.png" alt="Siamese Network Architecture" width="750"/>
+</p>
 In this project, the architecture is extended into a **Triplet Network** processing three images simultaneously:
 * **Anchor ($A$):** Reference image of an individual.
 * **Positive ($P$):** Another image of the **same** individual.
