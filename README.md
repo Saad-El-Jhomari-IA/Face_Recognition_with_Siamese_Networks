@@ -129,12 +129,11 @@ Layer-by-layer breakdown of the shared CNN encoder (`base_network`) taking `(105
 
 ### Learning Curves & Visual Predictions
 
-> 💡 *Save your Matplotlib figures from the notebook into an `assets/` directory to display them automatically below.*
 
-```markdown
+
+
 ![Accuracy and Loss Curves](assets/training_curves.png)
 ![Test Triplet Predictions](assets/triplet_predictions.png)
-```
 
 ---
 
